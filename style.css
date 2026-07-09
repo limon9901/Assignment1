@@ -2,7 +2,7 @@
     margin: 0%;
     padding: 0%;
     box-sizing: border-box;
-    
+
 }
 
 /* Import font */
@@ -11,18 +11,19 @@
 body {
     background-color: #FFFFFF;
     font-family: "Inter", sans-serif;
-    
+
 
 }
 
-/* container */
+/* common container */
 .container {
     max-width: 1320px;
     margin: auto;
-    padding: 0px 4px;
-    
 
-    
+
+
+
+
 }
 
 nav {
@@ -30,7 +31,7 @@ nav {
     width: 100%;
     position: fixed;
     z-index: 1000;
-    
+
 }
 
 .navdiv {
@@ -70,8 +71,9 @@ ul li a {
     font-size: 16px;
     color: #575757;
 }
+
 /* common button */
-button{
+button {
     font-size: 16px;
     font-weight: 700;
     color: #FFFFFF;
@@ -80,53 +82,118 @@ button{
     border-radius: 12px;
     border: none;
 }
+
 /* Header section */
-header{
+header {
     position: relative;
     background-image: url("./image/herobanner.jpg");
     width: 100%;
     height: 100vh;
     background-repeat: no-repeat;
     background-size: cover;
-    
-    
+
+
 }
-.headerdiv{
-   z-index: 1;
+
+.headerdiv {
+    z-index: 1;
     position: absolute;
-    
+
     width: 100%;
     height: 100%;
     display: flex;
     flex-direction: column;
     align-items: center;
-    
+
     padding: 210px 0px;
-    
-   
-    
+
+
+
 }
-.headerdiv h1{
+
+.headerdiv h1 {
     color: #FFFFFF;
     font-size: 80px;
     font-weight: 700;
     margin-bottom: 16px;
 }
-.headerdiv p{
-    color: #FFFFFFE6;
+
+.headerdiv p {
+    color: #FFFFFF;
+    opacity: 70%;
     width: 829px;
     text-align: center;
     font-size: 22px;
-    font-weight:400 ;
-    
+    font-weight: 400;
+
 }
-.buttondiv{
+
+.buttondiv {
     position: absolute;
     bottom: 80px;
- 
-   
+
+
 }
-.buttondiv button{
+
+.buttondiv button {
     font-size: 24px;
 
+}
+
+.speakdiv h2 {
+    padding: 80px 4px 56px;
+    font-size: 56px;
+    font-weight: 700;
+    color: #000102;
+    text-align: center;
+}
+
+/* Grid section */
+.griddiv {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+    margin-bottom: 100px;
+}
+
+.div1 {
+    background-color: #FFFFFF;
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px;
+    border-radius: 8px;
+    
+    
+}
+
+.div1 img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+   
+
+
+}
+
+.text-div {
+    padding: 24px;
+
+}
+
+.text-div h4 {
+    font-size: 12px;
+    font-weight: 600;
+    color: #2563EB;
+    margin-bottom: 8px;
+}
+.text-div h3{
+    font-size: 20px;
+    font-weight: 700;
+    color: #0D1B2A;
+    margin-bottom: 8px;
+}
+.text-div p{
+    font-size: 14px;
+    color: #575757;
+    font-weight: 400;
 }
