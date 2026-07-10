@@ -340,7 +340,7 @@ header {
 
 
 
-/* ---------- section ---------- */
+/* ---------- AI section ---------- */
 .section {
     padding: 60px 4px;
 
@@ -438,14 +438,10 @@ header {
     margin: 0;
 }
 
-.stars {
-    display: flex;
-    gap: 3px;
-}
 
-.stars svg {
-    width: 15px;
-    height: 15px;
+
+.stars span{
+    font-size: 15px;
 }
 
 .quote {
@@ -558,3 +554,4 @@ header {
     background: var(--blue-hover);
     transform: translateY(-1px);
 }
+/* ============ Generate a relevant section with AI section END ============ */
