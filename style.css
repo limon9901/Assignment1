@@ -81,6 +81,7 @@ button {
     padding: 12px 40px;
     border-radius: 12px;
     border: none;
+    cursor: pointer;
 }
 
 /* Header section */
@@ -225,6 +226,8 @@ header {
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
 }
+
+
 
 .card-div1 {
     text-align: left;
