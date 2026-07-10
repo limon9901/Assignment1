@@ -249,26 +249,31 @@ header {
 }
 
 .card-div1 p {
-   margin-bottom: 20px;
+    margin-bottom: 20px;
 }
-.card-div1 hr{
+
+.card-div1 hr {
     border: 1px solid #E5E7EB;
     margin-bottom: 20px;
 }
+
 .card-div1 ul {
     padding: 0px 15px;
-    
+
 }
-.card-div1 ul li{
+
+.card-div1 ul li {
     font-size: 14px;
     color: #333333;
     margin-bottom: 10px;
-    
+
 }
-.card-div1 ul li::marker{
+
+.card-div1 ul li::marker {
     color: #2563EB;
 }
-.card-div1 button{
+
+.card-div1 button {
     width: 100%;
     margin-top: 10px;
     font-size: 14px;
@@ -277,33 +282,279 @@ header {
     border: 1px solid #2563EB;
     border-radius: 8px;
 }
-.carddiv2{
+
+.carddiv2 {
     background-color: #0D1B2A;
     border-color: #0D1B2A;
 }
 
-.carddiv2 h5{
+.carddiv2 h5 {
     color: #93C5FD;
 }
-.carddiv2 h3{
+
+.carddiv2 h3 {
     color: #FFFFFF;
 }
-.carddiv2 p{
+
+.carddiv2 p {
     color: #FFFFFF;
     opacity: 50%;
 }
-.carddiv2 hr{
+
+.carddiv2 hr {
     border-color: #FFFFFF;
     opacity: 10%;
 }
-.carddiv2 ul li{
+
+.carddiv2 ul li {
     color: #FFFFFF;
     opacity: 80%;
 }
-.carddiv2 ul li::marker{
+
+.carddiv2 ul li::marker {
     color: #60A5FA;
 }
-.carddiv2 button{
+
+.carddiv2 button {
     background-color: #2563EB;
     color: #FFFFFF;
+}
+
+/* <!-- Generate a relevant section with AI --> */
+:root {
+    --navy: #111827;
+    --navy-soft: #1E293B;
+    --blue: #2563EB;
+    --blue-hover: #1D4ED8;
+    --heading: #111827;
+    --body: #6B7280;
+    --body-on-navy: #9CA3AF;
+    --border: #E5E7EB;
+    --white: #FFFFFF;
+    --radius-lg: 16px;
+    --radius-md: 10px;
+    --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04), 0 2px 10px rgba(16, 24, 40, 0.06);
+    --shadow-card-hover: 0 6px 14px rgba(16, 24, 40, 0.07), 0 18px 32px rgba(16, 24, 40, 0.10);
+    --shadow-cta: 0 8px 16px rgba(2, 6, 23, 0.20), 0 28px 56px rgba(2, 6, 23, 0.28);
+}
+
+
+
+/* ---------- section ---------- */
+.section {
+    padding: 60px 4px;
+
+}
+
+
+.section-header {
+    text-align: center;
+    max-width: 560px;
+    margin: 0 auto 64px;
+}
+
+.section-title {
+    font-size: 42px;
+    line-height: 1.15;
+    font-weight: 800;
+    color: var(--heading);
+    letter-spacing: -0.02em;
+    margin: 0 0 14px;
+}
+
+.section-subtitle {
+    font-size: 17px;
+    line-height: 1.6;
+    color: var(--body);
+    font-weight: 400;
+    margin: 0;
+}
+
+/* ---------- testimonial grid ---------- */
+.testimonial-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 80px;
+}
+
+.testimonial-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    padding: 32px 36px;
+    box-shadow: var(--shadow-card);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    transition: box-shadow .25s ease, transform .25s ease;
+}
+
+.testimonial-card:hover {
+    box-shadow: var(--shadow-card-hover);
+    transform: translateY(-3px);
+}
+
+.card-person {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+    border: 1px solid var(--border);
+}
+
+.person-meta {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.role-tag {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--blue);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin: 0;
+}
+
+.person-name {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--heading);
+    margin: 0;
+}
+
+.person-company {
+    font-size: 13.5px;
+    color: var(--body);
+    margin: 0;
+}
+
+.stars {
+    display: flex;
+    gap: 3px;
+}
+
+.stars svg {
+    width: 15px;
+    height: 15px;
+}
+
+.quote {
+    font-size: 15.5px;
+    line-height: 1.7;
+    color: #374151;
+    font-weight: 400;
+    margin: 0;
+}
+
+/* ---------- CTA card — dark navy, matches Pro pricing card + footer ---------- */
+.cta-card {
+    background: var(--navy);
+    border-radius: 20px;
+    box-shadow: var(--shadow-cta);
+    padding: 56px 64px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 48px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* soft bokeh circles — echoes the blurred lights in the hero photo */
+.cta-card .bokeh {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(40px);
+    pointer-events: none;
+}
+
+.bokeh--1 {
+    width: 220px;
+    height: 220px;
+    background: rgba(37, 99, 235, 0.35);
+    top: -90px;
+    right: 60px;
+}
+
+.bokeh--2 {
+    width: 140px;
+    height: 140px;
+    background: rgba(37, 99, 235, 0.20);
+    bottom: -60px;
+    right: 280px;
+}
+
+.bokeh--3 {
+    width: 90px;
+    height: 90px;
+    background: rgba(255, 255, 255, 0.06);
+    top: 20px;
+    left: -30px;
+}
+
+.cta-text {
+    max-width: 580px;
+    position: relative;
+    z-index: 1;
+}
+
+.cta-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: #60A5FA;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    margin: 0 0 12px;
+}
+
+.cta-title {
+    font-size: 32px;
+    line-height: 1.22;
+    font-weight: 800;
+    color: var(--white);
+    letter-spacing: -0.015em;
+    margin: 0 0 12px;
+}
+
+.cta-copy {
+    font-size: 16.5px;
+    line-height: 1.6;
+    color: var(--body-on-navy);
+    margin: 0;
+    font-weight: 400;
+}
+
+.btn-primary {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--blue);
+    color: var(--white);
+    font-size: 16px;
+    font-weight: 600;
+    padding: 16px 30px;
+    border-radius: var(--radius-md);
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1), 0 10px 24px rgba(37, 99, 235, 0.45);
+    transition: background .15s ease, transform .15s ease;
+    white-space: nowrap;
+    position: relative;
+    z-index: 1;
+}
+
+.btn-primary:hover {
+    background: var(--blue-hover);
+    transform: translateY(-1px);
 }
