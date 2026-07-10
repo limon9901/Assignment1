@@ -45,12 +45,20 @@ nav {
 .logo {
     width: 134px;
 
+    transition: all .3s ease;
+    cursor: pointer;
+
 }
 
 .logo img {
     display: block;
     width: 100%;
     height: auto;
+    transition: all .3s ease;
+}
+
+.logo:hover {
+    transform: translateY(-2px);
 }
 
 /* Menu items  */
@@ -70,6 +78,24 @@ nav {
     text-decoration: none;
     font-size: 16px;
     color: #575757;
+    position: relative;
+
+}
+
+nav ul li a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 0;
+    height: 2px;
+    background: #3B6EF5;
+    transition: width .3s ease;
+}
+
+nav ul li a:hover::after,
+nav ul li a.active::after {
+    width: 100%;
 }
 
 /* common button */
@@ -82,6 +108,13 @@ button {
     border-radius: 12px;
     border: none;
     cursor: pointer;
+    transition: all .3s ease;
+}
+
+button:hover {
+    background: #2F5BEA;
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(59, 110, 245, .45);
 }
 
 /* Header section */
@@ -155,14 +188,23 @@ header {
     grid-template-columns: repeat(2, 1fr);
     gap: 32px;
     margin-bottom: 100px;
+
 }
 
 .div1 {
     background-color: #FFFFFF;
     box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px;
     border-radius: 8px;
+    transition: all .35s ease;
+    cursor: pointer;
 
 
+}
+
+.div1:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, .12);
+    border-color: rgba(59, 110, 245, .25);
 }
 
 .div1 img {
@@ -174,7 +216,10 @@ header {
 
 
 
+
 }
+
+
 
 .text-div {
     padding: 24px;
@@ -235,6 +280,14 @@ header {
     background-color: #FFFFFF;
     border: 1px solid #E5E7EB;
     border-radius: 12px;
+    transition: all .35s ease;
+    cursor: pointer;
+}
+
+.card-div1:hover {
+    transform: translateY(-10px);
+    border-color: #3B6EF5;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, .12);
 }
 
 .card-div1 h5 {
@@ -443,7 +496,7 @@ header {
 
 
 
-.stars span{
+.stars span {
     font-size: 15px;
 }
 
@@ -557,67 +610,91 @@ header {
     background: var(--blue-hover);
     transform: translateY(-1px);
 }
+
 /* ============ Generate a relevant section with AI section END ============ */
-footer{
+footer {
 
     background-color: #0D1B2A;
 }
+
 .footerdiv {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 50px 4px;
 }
-.fotterdiv2 ul li{
+
+.fotterdiv2 ul li {
     list-style: none;
-  
+
 }
-.fotterdiv2 ul{
+
+.fotterdiv2 ul {
     display: flex;
     align-items: center;
-    justify-content:center ;
+    justify-content: center;
     gap: 20px;
 }
-.fotterdiv2 ul li a img{
+
+.fotterdiv2 ul li a img {
     width: 24px;
     height: 24px;
-   
+    transition: all .3s ease;
+
+
 }
+
+.fotterdiv2 ul li a:hover img {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(59, 110, 245, .35);
+}
+
+
 .footerdiv1 {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 4px;
+    transition: all .3s ease;
+    cursor: pointer;
 }
-.footerdiv1 span{
+.footerdiv1:hover{
+    transform: translateY(-2px);
+}
+
+.footerdiv1 span {
     color: #1D4ED8;
     font-weight: 700;
 }
 
-.footerdiv4 hr{
+.footerdiv4 hr {
     border: 1px solid #FFFFFF;
     opacity: 40%;
 }
-.footerdiv6{
+
+.footerdiv6 {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 20px 0px 40px ;
+    padding: 20px 0px 40px;
 }
-.footerdiv6 p{
-    font-size:16px ;
+
+.footerdiv6 p {
+    font-size: 16px;
     color: #FFFFFF;
     opacity: 40%;
 }
-.footerdiv6 ul{
+
+.footerdiv6 ul {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 24px;
 }
-.footerdiv6 ul li{
+
+.footerdiv6 ul li {
     list-style: none;
-    font-size:16px ;
+    font-size: 16px;
     color: #FFFFFF;
     opacity: 40%;
 }
