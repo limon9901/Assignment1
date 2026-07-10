@@ -555,3 +555,66 @@ header {
     transform: translateY(-1px);
 }
 /* ============ Generate a relevant section with AI section END ============ */
+footer{
+
+    background-color: #0D1B2A;
+}
+.footerdiv {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px 4px;
+}
+.fotterdiv2 ul li{
+    list-style: none;
+  
+}
+.fotterdiv2 ul{
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+    gap: 20px;
+}
+.fotterdiv2 ul li a img{
+    width: 24px;
+    height: 24px;
+   
+}
+.footerdiv1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+.footerdiv1 span{
+    color: #1D4ED8;
+    font-weight: 700;
+}
+
+.footerdiv4 hr{
+    border: 1px solid #FFFFFF;
+    opacity: 40%;
+}
+.footerdiv6{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0px 40px ;
+}
+.footerdiv6 p{
+    font-size:16px ;
+    color: #FFFFFF;
+    opacity: 40%;
+}
+.footerdiv6 ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
+.footerdiv6 ul li{
+    list-style: none;
+    font-size:16px ;
+    color: #FFFFFF;
+    opacity: 40%;
+}
