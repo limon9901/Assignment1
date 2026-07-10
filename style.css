@@ -54,19 +54,19 @@ nav {
 }
 
 /* Menu items  */
-ul {
+.navdiv ul {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 24px;
 }
 
-ul li {
+.navdiv ul li {
     list-style: none;
 
 }
 
-ul li a {
+.navdiv ul li a {
     text-decoration: none;
     font-size: 16px;
     color: #575757;
@@ -160,8 +160,8 @@ header {
     background-color: #FFFFFF;
     box-shadow: rgba(0, 0, 0, 0.1) 0px 0px 5px 0px, rgba(0, 0, 0, 0.1) 0px 0px 1px 0px;
     border-radius: 8px;
-    
-    
+
+
 }
 
 .div1 img {
@@ -170,7 +170,7 @@ header {
     height: auto;
     border-top-left-radius: 8px;
     border-top-right-radius: 8px;
-   
+
 
 
 }
@@ -186,14 +186,124 @@ header {
     color: #2563EB;
     margin-bottom: 8px;
 }
-.text-div h3{
+
+.text-div h3 {
     font-size: 20px;
     font-weight: 700;
     color: #0D1B2A;
     margin-bottom: 8px;
 }
-.text-div p{
+
+.text-div p {
     font-size: 14px;
     color: #575757;
     font-weight: 400;
+}
+
+/* Pricing Section */
+.pricing {
+    padding: 80px 4px;
+    text-align: center;
+}
+
+.pricing h3 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #0D1B2A;
+    margin-bottom: 12px;
+}
+
+.pricing p {
+    font-size: 16px;
+    font-weight: 400;
+    color: #575757;
+    margin-bottom: 48px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card-div1 {
+    text-align: left;
+    padding: 32px;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+}
+
+.card-div1 h5 {
+    font-size: 14px;
+    font-weight: 600;
+    color: #888888;
+    margin-bottom: 8px;
+}
+
+.card-div1 h3 {
+    font-size: 44px;
+    font-weight: 700;
+    clear: #0D1B2A;
+    margin: 0%;
+}
+
+.card-div1 p {
+   margin-bottom: 20px;
+}
+.card-div1 hr{
+    border: 1px solid #E5E7EB;
+    margin-bottom: 20px;
+}
+.card-div1 ul {
+    padding: 0px 15px;
+    
+}
+.card-div1 ul li{
+    font-size: 14px;
+    color: #333333;
+    margin-bottom: 10px;
+    
+}
+.card-div1 ul li::marker{
+    color: #2563EB;
+}
+.card-div1 button{
+    width: 100%;
+    margin-top: 10px;
+    font-size: 14px;
+    color: #2563EB;
+    background-color: transparent;
+    border: 1px solid #2563EB;
+    border-radius: 8px;
+}
+.carddiv2{
+    background-color: #0D1B2A;
+    border-color: #0D1B2A;
+}
+
+.carddiv2 h5{
+    color: #93C5FD;
+}
+.carddiv2 h3{
+    color: #FFFFFF;
+}
+.carddiv2 p{
+    color: #FFFFFF;
+    opacity: 50%;
+}
+.carddiv2 hr{
+    border-color: #FFFFFF;
+    opacity: 10%;
+}
+.carddiv2 ul li{
+    color: #FFFFFF;
+    opacity: 80%;
+}
+.carddiv2 ul li::marker{
+    color: #60A5FA;
+}
+.carddiv2 button{
+    background-color: #2563EB;
+    color: #FFFFFF;
 }
